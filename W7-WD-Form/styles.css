@@ -1,0 +1,31 @@
+/* styles.css */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 50px;
+}
+/* Styling the form and its elements */
+form {
+  margin-top: 20px;
+}
+/* Styling input fields */
+input[type="text"],
+input[type="email"] {
+  padding: 5px;
+  margin: 5px 0;
+  width: 200px;
+}
+/* Styling the submit button */
+input[type="submit"] {
+  padding: 5px 15px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+/* Styling the thank you message wich will be displayed in green color*/
+#thankYouMessage {
+  display: none;/*This message is hidden while the form is displayed*/
+  margin-top: 20px;
+  font-size: 18px;
+  color: rgb(0, 128, 0);
+  line-height: 1.6;
+}

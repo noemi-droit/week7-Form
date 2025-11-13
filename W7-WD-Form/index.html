@@ -1,0 +1,33 @@
+<!--Week 7 
+Lab"Form" 
+Noemi Llampa-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- Starting the form with a welcome to the user-->
+  <h1>Welcome!</h1>
+  <p>Please enter your details below:</p>
+
+<!--Creating the form with name and email fields -->
+  <form id="userForm">
+    Name (max 10 characters): 
+    <input type="text" id="fname" name="fname" maxlength="10" required><br><br>
+
+    E-mail: 
+    <input type="email" id="email" name="mail" required><br><br>
+<!--Submit button to send the form-->
+    <input type="submit" value="Submit">
+  </form>
+  <!-- Div to display thank you message after submission-->
+
+  <div id="thankYouMessage"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
